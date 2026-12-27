@@ -11,4 +11,4 @@ jobs:
   risk:
     runs-on: ubuntu-latest
     steps:
-      - uses: priyeshkpandey/bahu-pala/action@main
+      - uses: priyeshkpandey/bahu-pala/action@v1
